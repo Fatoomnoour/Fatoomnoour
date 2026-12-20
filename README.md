@@ -60,7 +60,7 @@ I start with the data contract and the core business problem. I focus on making 
 
 - **Bachelor’s Degree in Computer Science**, Faculty of Computers and Information, Minia University (2025)
 - **[Microsoft Certified: Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/en-us/users/fatmaelzahraanoureldin-3362/credentials/579fe70f3b8825b1)**
-- **Microsoft Fabric Data Engineer Associate** — DP-700 Candidate / Certification in Progress
+- **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** ✅
 
 ---
 
