@@ -30,7 +30,6 @@ Alongside engineering, I have 4+ years of leadership in technical education. I f
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[Pharmacy Stock Monitoring RAG](https://github.com/Fatoomnoour/pharmacy-stock-monitoring-rag)** | Kafka events, validation, alerts, forecasting, and operational monitoring. | [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://github.com/Fatoomnoour/pharmacy-stock-monitoring-rag) |
 | **[PharmStock AI Data Platform](https://github.com/Fatoomnoour/pharmstock-ai-data-platform)** | End-to-end lakehouse with Spark, Kafka, Airflow, dbt, MLflow, and Streamlit. | [![Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)](https://github.com/Fatoomnoour/pharmstock-ai-data-platform) |
 | **[NYC Taxi Lakehouse](https://github.com/Fatoomnoour/nyc-taxi-lakehouse)** | Bronze/Silver/Gold pipeline, automated quality checks, incremental loading, and backfills. | [![Data](https://img.shields.io/badge/Data%20Engineering-2563EB?logo=apacheairflow&logoColor=white)](https://github.com/Fatoomnoour/nyc-taxi-lakehouse) |
 | **[Fabric Retail Lakehouse](https://github.com/Fatoomnoour/fabric-retail-lakehouse)** | OneLake medallion design, Spark notebooks, pipeline orchestration, and SQL serving. | [![Fabric](https://img.shields.io/badge/Microsoft%20Fabric-117865?logo=microsoft&logoColor=white)](https://github.com/Fatoomnoour/fabric-retail-lakehouse) |
