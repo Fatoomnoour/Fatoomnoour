@@ -1,60 +1,35 @@
-<div align="center">
+<img src="./header.svg" width="100%" alt="Fatma Nour, data and automation engineer. The Arabic word الحل, the solution, cut through layers of paper.">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E7490,100:2563EB&height=200&section=header&text=Fatma%20Nour&fontSize=48&fontColor=FFFFFF&fontAlignY=34&desc=Data%20%26%20Automation%20Engineer%20for%20Multi-Branch%20Brands&descAlignY=58&descAlign=50" width="100%" alt="Fatma Nour — Data and Automation Engineer" />
+I build the systems a business with several branches runs on every day: the task app the staff open in the morning, the dashboard the manager checks, the WhatsApp inbox, the replies to Google reviews.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=0E7490&center=true&vCenter=true&width=760&lines=I+build+operations+systems+for+multi-branch+brands;Dashboards%2C+WhatsApp+automation+and+review+replies;Data+pipelines+with+Python%2C+SQL%2C+Spark+and+Fabric;Products+people+actually+use%2C+in+Arabic+and+English" alt="What Fatma builds" />
+The word in the picture is **الحل** (al-hal). It means "the solution", and it's the word I sign my work with.
 
-<a href="https://www.linkedin.com/in/fatma-nour-ai-trainer"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://fatoomnoour.github.io/fatma-portfolio/"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://fatoomnoour.github.io/-port-said_trip/"><img src="https://img.shields.io/badge/Live%20Product-Port%20Said%20Day%20Trip-F59E0B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Port Said Day Trip" /></a>
+Most of that work belongs to clients, so it isn't here. What you can open is my data engineering work, plus two things I run myself.
 
-</div>
+### Worth opening
 
-## Hello, I'm Fatma
+**[NYC Taxi Lakehouse](https://github.com/Fatoomnoour/nyc-taxi-lakehouse)**<br>
+Monthly taxi files go in, clean daily numbers come out. Every file gets a fingerprint, so a rerun skips what is already loaded and a run that died halfway picks up where it stopped.
 
-I'm a **Data & Automation Engineer** who builds the operating layer for multi-branch brands: branch task systems with photo proof, live indicator dashboards, WhatsApp inboxes with auto-replies, Google review reply automation, and daily reports that write themselves from real data.
+**[Clinical Guidelines RAG](https://github.com/Fatoomnoour/clinical-guidelines-rag)**<br>
+Ask a question about a medical guideline and it answers with the page number. If the answer isn't in the document, it says so. I set that cut-off by testing it on 20 questions.
 
-Underneath that sits solid data engineering — Python, SQL, Spark, Kafka, Airflow, dbt, and Microsoft Fabric lakehouses — certified with **DP-700** and **DP-900**. I also founded **Kids Coding Hub**, an Arabic-first coding and AI learning platform for children.
+**[PharmStock](https://github.com/Fatoomnoour/pharmstock-ai-data-platform)**<br>
+Team capstone. Pharmacy stock events move through Kafka, Spark, BigQuery and dbt. My part was the forecasting models and connecting them to the pipeline.
 
-## 🚀 Featured work
+**[Fabric Retail Lakehouse](https://github.com/Fatoomnoour/fabric-retail-lakehouse)**<br>
+A retail lakehouse laid out for Microsoft Fabric. It also runs on a laptop, so you can check it without a subscription.
 
-| Project | What it does | Live |
-| :--- | :--- | :--- |
-| **[Port Said Day Trip](https://github.com/Fatoomnoour/-port-said_trip)** | Arabic trip planner for Port Said & Port Fouad: day-trip or stay, hotels, meals, budget, shareable plan | [Open site](https://fatoomnoour.github.io/-port-said_trip/) |
-| **[Ops Follow-up](https://github.com/Fatoomnoour/ops-followup)** | Branch operations system: scheduled tasks, photo proof, missed-task alerts, supervisor compliance dashboard | [Open app](https://fatoomnoour.github.io/ops-followup/) |
-| **[PharmStock AI Data Platform](https://github.com/Fatoomnoour/pharmstock-ai-data-platform)** | End-to-end pharmacy stock platform: Kafka, Spark streaming, BigQuery, dbt, ML/RAG forecasting, Streamlit | — |
-| **[NYC Taxi Lakehouse](https://github.com/Fatoomnoour/nyc-taxi-lakehouse)** | Bronze/Silver/Gold lakehouse with data quality checks, incremental loading, Airflow backfills | — |
-| **[Fabric Retail Lakehouse](https://github.com/Fatoomnoour/fabric-retail-lakehouse)** | OneLake medallion design, Spark notebooks, SQL serving, DP-700 in practice | — |
-| **[Kids Coding Hub](https://github.com/Fatoomnoour/kids-coding-hub)** | Arabic-first bilingual coding & AI learning platform for ages 5–16 | [Open site](https://fatoomnoour.github.io/kids-coding-hub/) |
+**[Port Said day trip](https://github.com/Fatoomnoour/-port-said_trip)** · [open the site](https://fatoomnoour.github.io/-port-said_trip/)<br>
+Tell it where you're coming from and what you want to spend, and it plans the day hour by hour. In Arabic.
 
-## 🛠️ Toolbox
+**[Kids Coding Hub](https://github.com/Fatoomnoour/kids-coding-hub)** · [open the site](https://fatoomnoour.github.io/kids-coding-hub/)<br>
+The Arabic-first coding school for kids that I founded.
 
-| Area | Tools |
-| :--- | :--- |
-| **Automation & Products** | WhatsApp Business Platform, Google Business Profile APIs, Cloudflare Workers, Firebase, Supabase, Google Apps Script |
-| **Data Engineering** | Python, SQL, Apache Spark, Kafka, Airflow, dbt, ETL/ELT |
-| **Lakehouse & Warehouse** | Microsoft Fabric, OneLake, BigQuery, PostgreSQL, Parquet |
-| **Apps & Dashboards** | TypeScript, React, Streamlit, HTML/CSS, GitHub Pages, GitHub Actions |
-| **Quality** | pytest, data contracts, schema validation, CI on every pull request |
+### The short version
 
-## 📐 How I work
+Python, SQL, Spark, Airflow, dbt and Microsoft Fabric for data. Supabase, Firebase, Cloudflare Workers and Apps Script for the systems around it.
 
-Start from the business problem and the data contract. Separate raw from curated. Validate schema and business rules. Make it testable, observable, and safe to rerun. A system is not done when it runs once — it is done when a branch team uses it every day without calling me.
+Microsoft certified: Fabric Data Engineer Associate (DP-700) and [Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/en-us/users/fatmaelzahraanoureldin-3362/credentials/579fe70f3b8825b1). BSc in Computer Science, Minia University, 2025.
 
-## 📜 Certifications
-
-- **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** ✅
-- **[Microsoft Certified: Azure Data Fundamentals (DP-900)](https://learn.microsoft.com/en-us/users/fatmaelzahraanoureldin-3362/credentials/579fe70f3b8825b1)**
-- Bachelor's in Computer Science, Faculty of Computers and Information, Minia University (2025)
-
-## 🌐 Let's connect
-
-Open to data and automation roles and projects in **Saudi Arabia, UAE, and remote** — especially multi-branch retail, F&B, and services brands that want their operations and marketing running on one system.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/fatma-nour-ai-trainer"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0E7490,100:0F172A&height=100&section=footer" width="100%" alt="" />
-
-</div>
+Open to roles and projects in Saudi Arabia, the UAE, or remote. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/fatma-nour-ai-trainer), and there's more on [my site](https://fatoomnoour.github.io/fatma-portfolio/).
